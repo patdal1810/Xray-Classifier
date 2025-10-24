@@ -35,8 +35,17 @@ It includes:
 
 ---
 
-## Dataset Structure
+## Dataset Setup/Structure
 
+This project uses a public chest X-ray dataset available on Kaggle.
+
+### Option 1: COVID-19 Radiography Dataset
+Download from Kaggle:  
+[https://www.kaggle.com/datasets/tawsifurrahman/covid19-radiography-database](https://www.kaggle.com/datasets/tawsifurrahman/covid19-radiography-database)
+
+After downloading:
+1. Extract the archive (e.g., `covid19-radiography-database.zip`)
+2. Organize the folders like this:
 Your dataset should follow this folder layout:
 
 ```

@@ -71,3 +71,14 @@ augmented-data/
 .env
 *.swp
 *.swo
+
+
+
+# Datasets (ignored to keep repo small)
+dataset/
+dataset/train/
+dataset/test/
+augmented-data/
+*.zip
+*.tar.gz
+*.rar
