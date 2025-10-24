@@ -81,4 +81,3 @@ dataset/test/
 augmented-data/
 *.zip
 *.tar.gz
-*.rar
