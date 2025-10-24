@@ -1,0 +1,73 @@
+# ===========================================
+#   PYTHON CACHE / BUILD FILES
+# ===========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===========================================
+#   VIRTUAL ENVIRONMENTS
+# ===========================================
+.venv/
+env/
+venv/
+
+# ===========================================
+#   OS & EDITOR FILES
+# ===========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===========================================
+#   PYTHON PACKAGE / BUILD OUTPUT
+# ===========================================
+build/
+dist/
+*.egg-info/
+
+# ===========================================
+#   LOGS & TEMP FILES
+# ===========================================
+*.log
+*.tmp
+*.bak
+
+# ===========================================
+#   CHECKPOINTS & NOTEBOOKS
+# ===========================================
+.ipynb_checkpoints/
+
+# ===========================================
+#   TENSORFLOW / MODEL ARTIFACTS
+# ===========================================
+*.h5
+*.keras
+*.ckpt
+*.tflite
+artifacts/
+best_model.keras
+covid_classifier_model.keras
+
+# ===========================================
+#   DATASET DIRECTORY (DO NOT COMMIT)
+# ===========================================
+dataset/
+augmented-data/
+
+# ===========================================
+#   TRAINING OUTPUTS (OPTIONAL TO IGNORE)
+# ===========================================
+# Uncomment if you don't want plots in the repo
+# training_accuracy.png
+# training_loss.png
+# training_auc.png
+# confusion_matrix.png
+
+# ===========================================
+#   PYTHON ENVIRONMENT / OS-SPECIFIC FILES
+# ===========================================
+.env
+*.swp
+*.swo
